@@ -18,7 +18,7 @@ Clean build deletes all the previous artifacts, which ensures there are no issue
  
 Bootrun: ```./gradlew bootRun``` 
  
-There is a default bootrun defined to boot up the application on your localhost.  However, if you need a different spring profile you may want to modify the build.gradle to create a customer bootrun task, or to export the profile as part of the task. 
+There is a default bootrun defined to boot up the application on your localhost.  However, if you need a different spring profile you may want to modify the build.gradle to create a custom bootrun task, or to export the profile as part of the task. 
  
 bootRun {  
   args = ["--spring.profiles.active=local"]  
