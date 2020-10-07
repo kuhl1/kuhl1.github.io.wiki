@@ -3,7 +3,7 @@ This post is about getting comfortable with some of the magic that your build.gr
 ## Introductory: 
  
 ### Gradle Wrapper 
-Most gradle projects will have a gradle wrapper included, which specifies the version of gradle you would be using.  It also allows you to run your CI (continuous integration) pipeline, such as Jenkins) against the exact same gradle version.   
+Most gradle projects will have a gradle wrapper included, which specifies the version of gradle you would be using.  It also allows you to run your CI (continuous integration) pipeline, such as Jenkins, against the exact same gradle version.   
  
 ! When using a gradle wrapper you will see ./gradlew commands instead of gradle 
  
