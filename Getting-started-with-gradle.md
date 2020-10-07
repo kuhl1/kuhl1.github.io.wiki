@@ -26,7 +26,7 @@ bootRun {
  
 While the bootrun is active in the terminal, all the system logs will print as they would on the server.   
  
-When something goes wrong 
+### When something goes wrong 
  
 If a test is failing when you run the test suite, gradle will give you something like below.  It gives you the file where it failed, which test failed, and a short explanation of the error. 
 
