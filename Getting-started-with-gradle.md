@@ -1,6 +1,4 @@
-## Getting started with gradle 
- 
-This post is about getting comfortable with some of the magic that your build.gradle file is doing, assuming you're working with a gradle project.  For a baseline, I'm going to use the gradle file from dev central station as many of the teams at Ford are using EcoBoost or Quartermaster to generate their projects.  Disclaimer: I don't claim to be a gradle or groovy expert, only someone who has edited one at least five times. 
+This post is about getting comfortable with some of the magic that your build.gradle file is doing, assuming you're working with a gradle project.  For a baseline, I'm going to use the gradle file from dev central station as many of the teams at Ford are using EcoBoost or Quartermaster to generate their projects.  Disclaimer: I don't claim to be a gradle or groovy expert, only someone who has edited one _at least_ five times. 
  
 ### Introductory: 
  
