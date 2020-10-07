@@ -1,8 +1,8 @@
 This post is about getting comfortable with some of the magic that your build.gradle file is doing, assuming you're working with a gradle project.  For a baseline, I'm going to use the gradle file from dev central station as many of the teams at Ford are using EcoBoost or Quartermaster to generate their projects.  Disclaimer: I don't claim to be a gradle or groovy expert, only someone who has edited one _at least_ five times. 
  
-### Introductory: 
+## Introductory: 
  
-Gradle Wrapper 
+### Gradle Wrapper 
 Most gradle projects will have a gradle wrapper included, which specifies the version of gradle you would be using.  It also allows you to run your CI (continuous integration) pipeline, such as Jenkins) against the exact same gradle version.   
  
 ! When using a gradle wrapper you will see ./gradlew commands instead of gradle 
@@ -32,7 +32,7 @@ If a test is failing when you run the test suite, gradle will give you something
 
 This is nice when you are validating that all the tests are passing before a commit or merge, but probably not as good as running through the IDE when you are actively working on a class. 
  
-### Getting more interesting 
+## Getting more interesting 
 To really understand what's happening under the hood, try adding the flag dry-run to any gradle command: 
  
 ```./gradlew clean build –dry-run``` 
